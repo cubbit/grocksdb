@@ -365,3 +365,7 @@ func (opts *ReadOptions) SetIterStartTimestamp(ts []byte) {
 func (opts *ReadOptions) SetAutoReadaheadSize(enable bool) {
 	C.rocksdb_readoptions_set_auto_readahead_size(opts.c, boolToChar(enable))
 }
+
+func (opts *ReadOptions) SetAllowUnpreparedValue(enable bool) {
+	C.rocksdb_readptions_set_allow_unprepared_value(opts.c, boolToChar(enable))
+}
