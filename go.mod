@@ -1,4 +1,4 @@
-module github.com/linxGnu/grocksdb
+module github.com/cubbit/grocksdb
 
 go 1.17
 
